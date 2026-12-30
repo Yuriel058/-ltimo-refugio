@@ -12,9 +12,10 @@ jobs:
       - name: Preparar proyecto
         run: |
           npm init -y
-          npm install @capacitor/core@7 @capacitor/cli@7 @capacitor/android@7 three@0.128.0
+          npm install @capacitor/core@7 @capacitor/cli@7 @capacitor/android@7 three@0.128.0 @capacitor-community/text-to-speech@6
           mkdir www
           cp index.html www/
+          cp *.mp3 www/ 2>/dev/null || true
           cp node_modules/three/build/three.min.js www/
           sed -i 's#https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js#three.min.js#' www/index.html
           echo '{"appId":"com.ultimorefugio.juego","appName":"Ultimo Refugio","webDir":"www"}' > capacitor.config.json
