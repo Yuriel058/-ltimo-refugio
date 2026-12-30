@@ -57,11 +57,29 @@ jobs:
           mkdir -p $R/drawable $R/mipmap-anydpi-v26
           cat > $R/drawable/ur_icono.xml <<'FIN'
           <vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
-            <path android:fillColor="#e8823c" android:pathData="M28 48a26 26 0 1 0 52 0a26 26 0 1 0 -52 0Z"/>
-            <path android:fillColor="#05080a" android:pathData="M54 30L80 52H74V76H34V52H28Z"/>
-            <path android:fillColor="#ffd23f" android:pathData="M48 58H60V76H48Z"/>
-            <path android:fillColor="#05080a" android:pathData="M53 58H55V76H53Z"/>
-            <path android:fillColor="#8fce4a" android:pathData="M30 90L32 77L27 68L31 66L35 73L35 63L39 63L40 73L43 65L47 66L44 77L44 90Z"/>
+            <path android:fillColor="#e8823c" android:pathData="M33 40a21 21 0 1 0 42 0a21 21 0 1 0 -42 0Z"/>
+            <path android:fillColor="#f6b45a" android:pathData="M39 40a15 15 0 1 0 30 0a15 15 0 1 0 -30 0Z"/>
+            <path android:fillColor="#0a151a" android:pathData="M18 66V48H25V55H29V43H36V66ZM72 66V46H78V51H82V41H90V66Z"/>
+            <path android:fillColor="#263238" android:pathData="M39 53L54 40L69 53H66V71H42V53Z"/>
+            <path android:fillColor="#8d3b2e" android:pathData="M36 54L54 38L72 54L69 56L54 43L39 56Z"/>
+            <path android:fillColor="#ffd23f" android:pathData="M50 55H58V63H50Z"/>
+            <path android:fillColor="#6a472a" android:pathData="M44 60L64 67L62 70L43 63ZM64 60L44 68L45 71L65 63Z"/>
+            <path android:fillColor="#35402a" android:pathData="M16 69H92V92H16Z"/>
+            <path android:fillColor="#e0ac85" android:pathData="M29 54a5 5 0 1 0 10 0a5 5 0 1 0 -10 0Z"/>
+            <path android:fillColor="#2b1a10" android:pathData="M29 53L30 48L37 48L40 53Z"/>
+            <path android:fillColor="#3f6fd1" android:pathData="M28 60H40L41 74H28Z"/>
+            <path android:fillColor="#20262b" android:pathData="M29 73H33L32 85H27ZM36 73H40L42 85H37Z"/>
+            <path android:fillColor="#111416" android:pathData="M33 63H52V60H55V65H43L42 70H39L39 66H33Z"/>
+            <path android:fillColor="#e0ac85" android:pathData="M40 66a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"/>
+            <path android:fillColor="#93b56a" android:pathData="M69.5 55a5.5 5.5 0 1 0 11.0 0a5.5 5.5 0 1 0 -11.0 0Z"/>
+            <path android:fillColor="#3b2b22" android:pathData="M70 52L73 48L79 49L81 54Z"/>
+            <path android:fillColor="#ff3b30" android:pathData="M72 54a1 1 0 1 0 2 0a1 1 0 1 0 -2 0Z"/>
+            <path android:fillColor="#ff3b30" android:pathData="M76 54a1 1 0 1 0 2 0a1 1 0 1 0 -2 0Z"/>
+            <path android:fillColor="#3a0d0d" android:pathData="M73 57H78L76 60Z"/>
+            <path android:fillColor="#6e4a55" android:pathData="M70 61L80 61L81 75H69Z"/>
+            <path android:fillColor="#93b56a" android:pathData="M71 63L59 62L58 64L61 65L58 66L60 68L71 68Z"/>
+            <path android:fillColor="#2c2a25" android:pathData="M70 74H74L73 85H68ZM77 74H81L84 85H79Z"/>
+            <path android:fillColor="#8e1b14" android:pathData="M73 65L77 67L75 72L72 69Z"/>
           </vector>
           FIN
           cat > $R/drawable/ur_fondo.xml <<'FIN'
